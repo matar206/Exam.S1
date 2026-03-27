@@ -1,0 +1,135 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    background-color: aliceblue;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color:#ffffff;
+    
+}
+.headerlogo{
+    display: flex;
+     gap: 40px;
+     align-items: center;
+}
+.imglogo img{
+    width: 80px;
+    height: 80px;
+border-radius: 50%;
+border: 1px solid grey;
+}
+.headerlogo span{
+    font-weight: bold;
+    text-transform: uppercase;
+    
+}
+nav ul{
+    display: flex;
+    list-style-type: none;
+     gap: 40px;
+     margin-right: 15px;
+}
+li a{
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: black;
+}
+li a:hover{
+
+    color:blueviolet ;
+    letter-spacing: 0.2em;
+}
+section{
+    padding: 40px 40px;
+}
+.heading{
+    text-align: center;
+    text-transform: uppercase;
+}
+section hr{
+    width: 5%;
+    background-color: blueviolet;
+    height: 3px;
+    border-radius: 5px;
+
+}
+#accueil{
+    text-align: center;
+    padding: 50px;
+    padding-top: 50px;
+}
+#a-propos p{
+display: flex;
+}
+.content{
+    display: flex;
+    gap: 40px;
+    margin-bottom:3%
+}
+.content p{
+    text-align: justify;
+}
+.content-left{
+    max-width: 50%;
+}
+.content-left-img{
+    width: 40px;
+    height: 400px;
+    border-radius: 5px;
+}
+.divliens a{
+    padding: 15px;
+    text-transform: uppercase;
+    color: white;
+    text-decoration:none;
+    background-color: blueviolet;
+    border-radius: 10px;
+    margin-top: -2%;
+    margin-right: 69%;
+}
+.content-competences{
+display: flex;
+flex-wrap: wrap;
+}
+.content-competences span{
+    padding: 10px;
+    background-color: aliceblue;
+    border-radius:10px ;
+    margin: 2%;
+    gap: 40px;
+    
+}
+#contact {
+    padding: 40px;
+    background-color: white;
+    border:  1px solid;
+border-radius: 50px;
+width: 50%;
+box-shadow: 5px 5px 5px rgb(173 ,173, 227);
+}
+.form-groupe{
+    display: flex;flex-direction: column;
+     
+}
+.form-groupe label{
+    padding-bottom: 5px;
+
+}
+input textarea{
+    padding: 15px;
+    border-radius: 10px;
+    background-color: rgb(225,245,245);
+    border-color: rgb(225,245,245) ;
+}
+input:focus{
+    box-shadow: 2 2 2 rgb(173,173,277);
+}
+html{
+    scroll-behavior: smooth;
+}
